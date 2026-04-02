@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #0a0a0a;
+            color: #e8e8e8;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .container { max-width: 540px; text-align: center; }
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #ffd700, #ffaa00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #aaa;
+            margin-bottom: 1.5rem;
+        }
+        .features {
+            text-align: left;
+            margin: 2rem 0;
+        }
+        .features li {
+            list-style: none;
+            padding: 0.5rem 0;
+            color: #ccc;
+            font-size: 1rem;
+        }
+        .features li::before {
+            content: "\2726  ";
+            color: #ffd700;
+        }
+        footer {
+            margin-top: 3rem;
+            color: #555;
+            font-size: 0.85rem;
+        }
+        a { color: #ffd700; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Achievements</h1>
+        <p>Map your life's achievements as an interconnected graph. Track progress, discover patterns, and celebrate milestones.</p>
+
+        <ul class="features">
+            <li>Visual achievement graph with radial layout</li>
+            <li>Group detection with customizable colors</li>
+            <li>Radar chart showing progress across life areas</li>
+            <li>Completion tracking with checklist items</li>
+            <li>Export and import your data</li>
+        </ul>
+
+        <p><a href="privacy.html">Privacy Policy</a></p>
+
+        <footer>&copy; 2026 Sharon. All rights reserved.</footer>
+    </div>
+</body>
+</html>
